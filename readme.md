@@ -2,6 +2,8 @@
 
 Boilerplate for building CLI applications with [Ink](https://github.com/vadimdemedes/ink) 6.x, React 19, and TypeScript.
 
+> Click **"Use this template"** on GitHub to create a new repo from this starter.
+
 ## Stack
 
 - **Ink 6** — React renderer for the terminal
@@ -11,6 +13,7 @@ Boilerplate for building CLI applications with [Ink](https://github.com/vadimdem
 - **ink-testing-library** — test utilities for Ink components
 - **XO + Prettier** — linting and formatting
 - **release-it** — versioning and publishing
+- **GitHub Actions** — CI on push and PR
 
 ## Getting Started
 
@@ -26,6 +29,9 @@ yarn start
 
 # Run tests
 yarn test
+
+# Type-check (includes tests)
+yarn typecheck
 
 # Lint and format
 yarn lint
@@ -45,3 +51,7 @@ test/
 ## Requirements
 
 - Node.js >= 22 (required by Ink 6)
+
+## License
+
+MIT
